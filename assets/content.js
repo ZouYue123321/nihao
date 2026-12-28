@@ -54,6 +54,9 @@ window.SITE = {
   // 文章：id 对应正文文件 assets/articles/<id>.js；cover 为封面图片路径（留空 "" 则显示文字封面，文字取 coverText，没填就取标题前几个字）
   // 新增文章：复制一项，起一个新 id，并新建 assets/articles/<新id>.js（照抄现有文件格式）
   articles: [
+    { id: "a20261228-douyin-interest-card", date: "2026.12.28", cover: "assets/a20261228-douyin-interest-card.jpg",
+      title: "做了5张抖音兴趣卡，一分钱没分：不给钱还禁带货，抖音到底在图什么？",
+      summary: "自己做了 5 张抖音兴趣卡，账面现金收入是零。抖音现在不给钱，不是因为兴趣卡没法赚钱，而是先用流量换供给，把轻应用入口塞进推荐流。" },
     { id: "PSt1e860vAuL44wHJHmorw", date: "2026.10.14", cover: "assets/PSt1e860vAuL44wHJHmorw.jpg",
       title: "Claude写代码太快，Anthropic连Git都换了：AI编程正在逼整个软件开发流程重新设计？",
       summary: "AI 写代码越来越快，代码管理、测试、审查和发布开始跟不上；评价 AI 编程，要看它提升了哪一步、又在哪一步新增了成本。" },
